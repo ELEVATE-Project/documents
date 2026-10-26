@@ -57,7 +57,19 @@ const sidebars = {
           type: 'doc',
           id: 'gettingstarted', // document ID
           label: 'Getting Started with the Application', // sidebar label
-        },      
+        },  
+
+         {
+          type: 'doc',
+          id: 'accessrecord', // document ID
+          label: 'Accessing and Recording School Problems', // sidebar label
+        },   
+        
+        {
+          type: 'doc',
+          id: 'updateprofile', // document ID
+          label: 'Updating Your Profile', // sidebar label
+        },       
         
         
            ]
@@ -73,11 +85,7 @@ const sidebars = {
           label: 'Addressing Challenges and Solutions', // sidebar label
         },
           
-        {
-          type: 'doc',
-          id: 'updateprofile', // document ID
-          label: 'Updating Your Profile', // sidebar label
-        },
+        
            ]
      },   
    
